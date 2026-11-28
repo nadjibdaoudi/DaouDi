@@ -261,7 +261,7 @@
             android:name="com.newtube.mobile.icon.RedCrt"
             android:enabled="false"
             android:exported="true"
-            android:icon="@mipmap/app_icon_default"
+            android:icon="@mipmap/app_icon"
             android:targetActivity="com.liskovsoft.smartyoutubetv2.tv.ui.main.SplashActivity">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
