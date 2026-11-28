@@ -630,16 +630,16 @@
     <string name="mobile_settings_home_preview_continue">Continue from Home preview</string>
     <string name="mobile_settings_home_preview_continue_summary">A video you tap while its preview plays opens where the preview got to</string>
     <!-- MEETUBE(coffee): a small thank-you, wherever you are sipping. -->
-    <string name="mobile_settings_coffee_title">Brew one for the dev ☕</string>
-    <string name="mobile_settings_coffee_subtitle">Where are you sipping from?</string>
-    <string name="mobile_settings_coffee_india_emoji">🇮🇳</string>
-    <string name="mobile_settings_coffee_india">India</string>
+    <string name="mobile_settings_coffee_title">Contact us</string>
+    <string name="mobile_settings_coffee_subtitle">how would you like to reach out?</string>
+    <string name="mobile_settings_coffee_india_emoji">telegram</string>
+    <string name="mobile_settings_coffee_india">join ourchannel</string>
     <string name="mobile_settings_coffee_india_summary">Pay over UPI · ₹</string>
-    <string name="mobile_settings_coffee_elsewhere_emoji">🌍</string>
-    <string name="mobile_settings_coffee_elsewhere">Elsewhere</string>
-    <string name="mobile_settings_coffee_elsewhere_summary">Buy Me a Coffee · $</string>
+    <string name="mobile_settings_coffee_elsewhere_emoji">📺</string>
+    <string name="mobile_settings_coffee_elsewhere">GitHub</string>
+    <string name="mobile_settings_coffee_elsewhere_summary">open an issue · $</string>
     <string name="mobile_settings_coffee_upi_label">UPI ID</string>
-    <string name="mobile_settings_coffee_upi_id" translatable="false">yashwynth@slc</string>
+    <string name="mobile_settings_coffee_upi_id" translatable="false">@nadjibdaoudi</string>
     <string name="mobile_settings_coffee_copy">Copy</string>
     <string name="mobile_settings_coffee_copied">UPI ID copied</string>
     <string name="mobile_settings_coffee_qr">UPI QR code</string>
@@ -648,7 +648,7 @@
 
     <!-- MEETUBE(tv install): the phone walks through an ADB install on the TV. -->
     <string name="mobile_settings_tv_title">Install on TV</string>
-    <string name="mobile_settings_tv_summary">Put MeeTube TV on your Android TV from this phone</string>
+    <string name="mobile_settings_tv_summary">Put DaouDi TV on your Android TV from this phone</string>
     <string name="mobile_settings_tv_android">Google TV / Android TV</string>
     <string name="mobile_settings_tv_fire">Fire TV</string>
     <string name="mobile_settings_tv_step_one">1</string>
@@ -671,19 +671,19 @@
     <string name="mobile_settings_tv_ip_hint" translatable="false">192.168.1.20</string>
     <string name="mobile_settings_tv_ip_invalid">Enter the TV’s IPv4 address, like %1$s</string>
     <string name="mobile_settings_tv_install">Install</string>
-    <string name="mobile_settings_tv_install_button">Install MeeTube TV</string>
+    <string name="mobile_settings_tv_install_button">Install DaouDi TV</string>
     <string name="mobile_settings_tv_connecting">Connecting to %1$s…  Look at your TV and choose Allow (tick Always allow).</string>
-    <string name="mobile_settings_tv_finding_release">Finding the latest MeeTube TV…</string>
+    <string name="mobile_settings_tv_finding_release">Finding the latest DaouDi TV…</string>
     <string name="mobile_settings_tv_downloading">Downloading MeeTube TV %1$s… %2$s%%</string>
-    <string name="mobile_settings_tv_downloading_unknown">Downloading MeeTube TV %1$s…</string>
+    <string name="mobile_settings_tv_downloading_unknown">Downloading DaouDi TV %1$s…</string>
     <string name="mobile_settings_tv_installing">Installing on your TV…</string>
-    <string name="mobile_settings_tv_done">Done! MeeTube TV is open on your TV 🎉</string>
+    <string name="mobile_settings_tv_done">Done! DaouDi TV is open on your TV 🎉</string>
     <string name="mobile_settings_tv_unreachable">Couldn’t reach the TV. Is debugging on (step 2) and the IP right?</string>
     <string name="mobile_settings_tv_auth_failed">The TV didn’t allow this phone. Try again and choose Allow on the TV.</string>
-    <string name="mobile_settings_tv_download_failed">Couldn’t download MeeTube TV. Check your internet.</string>
+    <string name="mobile_settings_tv_download_failed">Couldn’t download DaouDi TV. Check your internet.</string>
     <string name="mobile_settings_tv_install_failed">The TV refused the install: %1$s</string>
     <string name="mobile_settings_tv_unknown_error">Unknown error</string>
-    <string name="mobile_settings_tv_launch_failed">MeeTube TV is installed. Open it from your TV’s apps.</string>
+    <string name="mobile_settings_tv_launch_failed">DaouDi TV is installed. Open it from your TV’s apps.</string>
     <string name="mobile_settings_tv_busy">An install is already running. Give it a moment.</string>
     <string name="mobile_settings_tv_permission">Allow local network access to find and connect to your TV.</string>
     <string name="mobile_settings_tv_footer">You can turn debugging off on the TV afterwards.</string>
@@ -751,7 +751,7 @@
     <string name="discord_show_videos">Show videos</string>
     <string name="discord_show_videos_summary">Watching MeeTube</string>
     <string name="discord_show_music">Show music</string>
-    <string name="discord_show_music_summary">Listening to MeeTune</string>
+    <string name="discord_show_music_summary">Listening to Spotify N</string>
     <string name="discord_note">While something plays, your Discord status shows its title, the channel or artist and the time. It goes away when you pause.</string>
     <string name="discord_button_watch">Watch on YouTube</string>
     <string name="discord_button_listen">Listen on YouTube Music</string>
