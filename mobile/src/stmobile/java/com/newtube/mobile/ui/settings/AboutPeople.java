@@ -58,6 +58,8 @@ final class AboutPeople {
 
     static SettingsPages.Page contributors(Context context) {
         List<SettingsRow> rows = new ArrayList<>();
+        rows.add(SettingsRow.header("DaouDi Developer"));
+        rows.add(person("nadjibdaoudi", "Creator and Developer of DaouDi"));
         rows.add(SettingsRow.header(context.getString(R.string.mobile_about_contributors_code)));
         rows.add(person("Capricornus007", context.getString(R.string.mobile_about_credit_zh_tw)));
         rows.add(person("MAKAKAIglitch", context.getString(R.string.mobile_about_credit_ru)));
