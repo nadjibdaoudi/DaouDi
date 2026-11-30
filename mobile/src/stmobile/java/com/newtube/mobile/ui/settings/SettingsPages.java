@@ -269,16 +269,16 @@ public final class SettingsPages {
         }
 
         rows.add(SettingsRow.divider());
-        rows.add(SettingsRow.page(R.drawable.ic_about_groups, context.getString(R.string.mobile_about_reporters),
-                context.getString(R.string.mobile_about_reporters_summary), ABOUT_REPORTERS));
+       // rows.add(SettingsRow.page(R.drawable.ic_about_groups, context.getString(R.string.mobile_about_reporters),
+        //        context.getString(R.string.mobile_about_reporters_summary), ABOUT_REPORTERS));
         rows.add(SettingsRow.page(R.drawable.ic_about_handshake, context.getString(R.string.mobile_about_contributors),
                 context.getString(R.string.mobile_about_contributors_summary), ABOUT_CONTRIBUTORS));
-        rows.add(icon(R.drawable.ic_about_code, SettingsRow.action(context.getString(R.string.about_source_code),
-                context.getString(R.string.about_source_code_url).replace("https://", ""),
-                page -> Utils.openLinkExt(page.requireContext(), context.getString(R.string.about_source_code_url)))));
-        rows.add(icon(R.drawable.ic_about_gavel, SettingsRow.action(context.getString(R.string.about_license),
-                context.getString(R.string.about_license_name),
-                page -> Utils.openLinkExt(page.requireContext(), context.getString(R.string.about_license_url)))));
+    //    rows.add(icon(R.drawable.ic_about_code, SettingsRow.action(context.getString(R.string.about_source_code),
+         //       context.getString(R.string.about_source_code_url).replace("https://", ""),
+            //    page -> Utils.openLinkExt(page.requireContext(), context.getString(R.string.about_source_code_url)))));
+   //     rows.add(icon(R.drawable.ic_about_gavel, SettingsRow.action(context.getString(R.string.about_license),
+          //      context.getString(R.string.about_license_name),
+          //      page -> Utils.openLinkExt(page.requireContext(), context.getString(R.string.about_license_url)))));
         rows.add(SettingsRow.custom(context.getString(R.string.mobile_about_tv_title), SettingsPages::tvTeaser));
 
         return new Page(context.getString(R.string.about_app, context.getString(R.string.app_name)), rows);
