@@ -148,7 +148,7 @@
     <string name="mobile_you_about">About DaouDi ›</string>
     <string name="mobile_card_style_plain">Minimal</string>
     <string name="mobile_card_style_plain_desc">Faint glass on black with a glass edge, no accent</string>
-    <string name="mobile_card_style_minimal">MeeTube minimal</string>
+    <string name="mobile_card_style_minimal">DaouDi minimal</string>
     <string name="mobile_card_style_minimal_desc">A soft accent glow in the top right, the edge warming at the bottom right</string>
     <string name="mobile_card_style_ember">Corner ember</string>
     <string name="mobile_card_style_ember_desc">Almost black, with one accent light pooled in the bottom right</string>
@@ -345,7 +345,7 @@
     <string name="mobile_signin_step1_title">Tap \u201cContinue with Google\u201d</string>
     <string name="mobile_signin_step1_caption">Google\'s sign-in page opens right here.</string>
     <string name="mobile_signin_step2_title">Choose your account and allow access</string>
-    <string name="mobile_signin_step2_caption">The page may mention a TV or another device \u2014 that\'s normal: MeeTube signs in the same way a TV does, so your password never touches the app.</string>
+    <string name="mobile_signin_step2_caption">The page may mention a TV or another device \u2014 that\'s normal: DaouDi signs in the same way a TV does, so your password never touches the app.</string>
     <string name="mobile_signin_step3_title">Come back to DaouDi</string>
     <string name="mobile_signin_step3_caption">Sign-in finishes by itself \u2014 nothing else to do.</string>
     <string name="mobile_signin_code_label">Google will show this code \u2014 check it matches:</string>
@@ -385,7 +385,7 @@
     <string name="action_signin">Sign in</string>
     <string name="mobile_empty_generic">Nothing to show here yet</string>
     <string name="mobile_empty_subscriptions">Videos from channels you subscribe to show up here</string>
-    <string name="mobile_empty_my_videos">Your public uploads show up here. YouTube keeps private and unlisted videos out of the TV sign-in MeeTube uses.</string>
+    <string name="mobile_empty_my_videos">Your public uploads show up here. YouTube keeps private and unlisted videos out of the TV sign-in DaouDi uses.</string>
     <!-- Same empty state, but the device has no working network: say so instead of blaming the feed. -->
     <string name="mobile_empty_no_connection">No connection. Check your network and try again.</string>
     <!-- Channel / uploads / playlist pages (MobileChannel*Activity): the first page failed with a
