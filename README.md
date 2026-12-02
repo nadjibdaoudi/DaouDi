@@ -1,6 +1,6 @@
 <p align="center"><img src=".github/assets/meetube/icon.png" width="112" alt="MeeTube logo"></p>
 
-<h1 align="center">MeeTube</h1>
+<h1 align="center">DaouDi</h1>
 
 <p align="center">
 <a href="https://github.com/yashoncode/meetube/releases/latest"><img src="https://img.shields.io/github/v/release/yashoncode/meetube?style=for-the-badge&label=Release&color=0e75b6" alt="Release"></a>
